@@ -1,0 +1,130 @@
+<section id="achievements" class="achievements">
+        <h2 class="section-title reveal">Achievements & Certifications</h2>
+        
+        <!-- Animated Stats -->
+        <div class="stats-container reveal">
+            <div class="stat-box">
+                <div class="stat-number counter" data-target="3">0</div>
+                <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number counter" data-target="15">0</div><span style="font-size:3.5rem; color:var(--accent-purple); font-weight:800;">+</span>
+                <div class="stat-label">Process Optimizations</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number counter" data-target="10">0</div>
+                <div class="stat-label">Pro Certifications</div>
+            </div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px;">
+            <!-- Certifications -->
+            <div class="reveal">
+                <h3 style="margin-bottom: 24px; color: var(--accent-gold); font-size: 1.5rem; font-family: 'Outfit', sans-serif;">Licenses & Certifications</h3>
+                <div class="cert-list">
+                    <a href="assets/Business_Analyst.pdf" target="_blank" class="cert-item" style="text-decoration: none;">
+                        <i class="fas fa-certificate cert-icon"></i>
+                        <div>
+                            <h4 style="color: var(--text-main);">Business Analyst Certification</h4>
+                            <p style="color: var(--text-muted); font-size: 0.9rem;">Agile Enterprise Coach</p>
+                        </div>
+                    </a>
+                    <a href="assets/Excel-for-Beginners-227672.pdf" target="_blank" class="cert-item" style="text-decoration: none;">
+                        <i class="fas fa-file-excel cert-icon"></i>
+                        <div>
+                            <h4 style="color: var(--text-main);">Excel for Beginners-227672</h4>
+                            <p style="color: var(--text-muted); font-size: 0.9rem;">Parul University</p>
+                        </div>
+                    </a>
+                    <a href="assets/Import-Export-Management-(227320).pdf" target="_blank" class="cert-item" style="text-decoration: none;">
+                        <i class="fas fa-globe cert-icon"></i>
+                        <div>
+                            <h4 style="color: var(--text-main);">Import Export Management-(227320)</h4>
+                            <p style="color: var(--text-muted); font-size: 0.9rem;">Parul University</p>
+                        </div>
+                    </a>
+                    <a href="assets/Microfinance-(227671).pdf" target="_blank" class="cert-item" style="text-decoration: none;">
+                        <i class="fas fa-hand-holding-usd cert-icon"></i>
+                        <div>
+                            <h4 style="color: var(--text-main);">Microfinance-(227671)</h4>
+                            <p style="color: var(--text-muted); font-size: 0.9rem;">Parul University</p>
+                        </div>
+                    </a>
+                    <a href="assets/GST-(227302).pdf" target="_blank" class="cert-item" style="text-decoration: none;">
+                        <i class="fas fa-file-invoice-dollar cert-icon"></i>
+                        <div>
+                            <h4 style="color: var(--text-main);">GST -(227302)</h4>
+                            <p style="color: var(--text-muted); font-size: 0.9rem;">Parul University</p>
+                        </div>
+                    </a>
+
+                    <div id="hidden-certs" style="display: none; flex-direction: column; gap: 16px;">
+                        <a href="assets/Nutrition_Certificate.jpeg" target="_blank" class="cert-item" style="text-decoration: none;">
+                            <i class="fas fa-apple-alt cert-icon"></i>
+                            <div>
+                                <h4 style="color: var(--text-main);">Certificate in Nutrition</h4>
+                                <p style="color: var(--text-muted); font-size: 0.9rem;">Fabulous Body Inc</p>
+                            </div>
+                        </a>
+                        <a href="assets/Dairy_Production_Certificate.jpeg" target="_blank" class="cert-item" style="text-decoration: none;">
+                            <i class="fas fa-cow cert-icon"></i>
+                            <div>
+                                <h4 style="color: var(--text-main);">Dairy Production and Management</h4>
+                                <p style="color: var(--text-muted); font-size: 0.9rem;">Penn State College of Agricultural Sciences</p>
+                            </div>
+                        </a>
+                        <a href="assets/Project-Management-(227039).pdf" target="_blank" class="cert-item" style="text-decoration: none;">
+                            <i class="fas fa-tasks cert-icon"></i>
+                            <div>
+                                <h4 style="color: var(--text-main);">Project Management</h4>
+                                <p style="color: var(--text-muted); font-size: 0.9rem;">Professional Certification</p>
+                            </div>
+                        </a>
+                        <a href="assets/The_COSHH_Risk_Assessor_Certi_cation.pdf" target="_blank" class="cert-item" style="text-decoration: none;">
+                            <i class="fas fa-shield-alt cert-icon"></i>
+                            <div>
+                                <h4 style="color: var(--text-main);">The COSHH Risk Assessor Certification</h4>
+                                <p style="color: var(--text-muted); font-size: 0.9rem;">Health & Safety</p>
+                            </div>
+                        </a>
+                        <a href="assets/Unlock-the-Power-of-Color-Master-Color-Psychology-for-Marketing-Designing_Art_Branding-and-Personal-Development.pdf" target="_blank" class="cert-item" style="text-decoration: none;">
+                            <i class="fas fa-palette cert-icon"></i>
+                            <div>
+                                <h4 style="color: var(--text-main);">Master Color Psychology</h4>
+                                <p style="color: var(--text-muted); font-size: 0.9rem;">Marketing & Design</p>
+                            </div>
+                        </a>
+                    </div>
+
+                    <button id="toggle-certs-btn" class="btn btn-secondary" style="margin-top: 10px; width: 100%; border-color: var(--glass-border); justify-content: center;" onclick="const hc = document.getElementById('hidden-certs'); if(hc.style.display === 'none') { hc.style.display = 'flex'; this.innerHTML = 'Show Less <i class=\'fas fa-chevron-up\'></i>'; } else { hc.style.display = 'none'; this.innerHTML = 'Show More <i class=\'fas fa-chevron-down\'></i>'; }">Show More <i class="fas fa-chevron-down"></i></button>
+                </div>
+            </div>
+
+            <!-- Achievement Highlights -->
+            <div class="reveal">
+                <h3 style="margin-bottom: 24px; color: var(--accent-purple); font-size: 1.5rem; font-family: 'Outfit', sans-serif;">Key Highlights</h3>
+                <div class="achievements-grid">
+                    <div class="glass-card achievement-card" style="padding: 20px;">
+                        <i class="fas fa-user-tie achievement-icon"></i>
+                        <h4>MBA Candidate & Business Analyst</h4>
+                    </div>
+                    <div class="glass-card achievement-card" style="padding: 20px;">
+                        <i class="fas fa-project-diagram achievement-icon"></i>
+                        <h4>Cross-Functional Project Leadership</h4>
+                    </div>
+                    <div class="glass-card achievement-card" style="padding: 20px;">
+                        <i class="fas fa-chart-line achievement-icon"></i>
+                        <h4>Revenue Modeling Expertise</h4>
+                    </div>
+                    <div class="glass-card achievement-card" style="padding: 20px;">
+                        <i class="fas fa-search-dollar achievement-icon"></i>
+                        <h4>Market Research & Strategy</h4>
+                    </div>
+                    <div class="glass-card achievement-card" style="padding: 20px; grid-column: 1 / -1;">
+                        <i class="fas fa-cogs achievement-icon"></i>
+                        <h4>Process Optimization Specialist</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
